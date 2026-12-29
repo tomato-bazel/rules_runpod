@@ -27,8 +27,8 @@ bazel_dep(name = "rules_openapi", version = "0.2.0")
 # `.run` sibling.
 bazel_dep(name = "rules_shell", version = "0.6.1")
 
-# Dev-only.
-bazel_dep(name = "stardoc", version = "0.7.2", dev_dependency = True)
+# Dev-only: generates README.md and docs/.
+bazel_dep(name = "rules_readme", version = "0.0.5", dev_dependency = True)
 
 # ─── Rust toolchain ────────────────────────────────────────────────
 rust = use_extension("@rules_rust//rust:extensions.bzl", "rust")

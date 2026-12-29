@@ -51,3 +51,5 @@ alias(
     name = "tui",
     actual = "//tui:runpod-tui",
 )
+
+exports_files(["README.md"])
